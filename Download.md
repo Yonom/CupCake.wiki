@@ -1,0 +1,1 @@
+Please visit [http://cupcake.yonom.org/](http://cupcake.yonom.org/) to download the latest version of CupCake.
