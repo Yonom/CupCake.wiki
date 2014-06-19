@@ -1,7 +1,7 @@
 Welcome to CupCake wiki, the best place to get started with CupCake!
 
 ## Getting Started (Users)
-1. [TODO:] Downloading and installing CupCake
+1. [Downloading CupCake](Download)
 2. [CupCake Client tutorial](Client-Tutorial)
 3. [Using Commands](Commands)
 
