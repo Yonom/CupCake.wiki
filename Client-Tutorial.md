@@ -63,5 +63,5 @@ To add a plugin, navigate to **Tools -> Open Profiles Folder...** This will open
 If you want to install a Plugin for all Profiles, you can copy it to `My Documents\CupCake\Plugins\`
 
 ## Recent list
-If there is a configuration that you use very often, you can rename it from the recent list by Right-clicking on the item and select **Rename...**
+If there is a configuration that you use very often, you can rename it from the recent list by Right-clicking on the item and select **Rename...**  
 To remove an item from this list, select **Remove From List**
