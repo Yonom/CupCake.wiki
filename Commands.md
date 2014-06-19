@@ -1,4 +1,3 @@
-# CupCake Commands
 To communicate with a CupCake bot, you must use commands. Commands can be provided by Plugins you install, but CupCake itself also has its own list of commands. For example, if you are building a map with a group of people, all you need is just vanilla CupCake without any plugins and everyone in your team will be able to save the map at any time.
 
 ## Calling Commands
