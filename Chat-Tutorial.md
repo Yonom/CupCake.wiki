@@ -1,8 +1,14 @@
 CupCake provides you with an API to send chat messages. These chat messages will be formatted automatically to make all chat messages by the bot consistent.
 
 ## About Chatter
-`Chatter` provides you with methods that allow you to run EE commands and also write chat messages.
+`Chatter` provides you with methods that allow you to send EE chat messages and also run EE commands. 
 
+### Features
+- Chatter automatically adds a delay between chats to prevent the bot from sending too many chat messages. 
+- If a given chat message is longer than 80 characters, it is split in smaller parts. 
+- If the same message is trying to be sent for the 5th time, a dot is added in the front of the message to bypass the anti-spam system of EE.
+
+### Functions
 This is the list of methods the `Chatter` contains:
 - `Send(string msg)`: Sends the specified chat message without formatting.
 - `Chat(string msg)`: Sends the specified chat message with the current chat style.
