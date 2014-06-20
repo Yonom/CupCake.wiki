@@ -1,7 +1,7 @@
 All communication between the different parts of CupCake, and also with plugins, is done through the central events system of CupCake.
 
 ## About EventsService
-While `EventsService` is usually not accessed directly by plugins, it is the class that manages events and their handlers. An event is a class which inherits from the `Event` class. There can only be one event type per class.
+While `EventsService` is usually not accessed directly by plugins, it is the class that manages events and their handlers. An event is a class that inherits from the `Event` class. There can only be one event type per class.
 Here are some examples of Events included in CupCake's API:
 - JoinPlayerEvent: Raised when a player is added to the player's list.
 - InitReceiveEvent: Raised when the bot has received the "init" message from EE.
