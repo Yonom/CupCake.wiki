@@ -6,7 +6,7 @@ CupCake provides you with an API to send chat messages. These chat messages will
 ### Features
 - `Chatter` automatically adds a delay between chats to prevent the bot from sending too many chat messages. 
 - If a given chat message is longer than 80 characters, it will be split in smaller parts. 
-- If the same message is trying to be sent for the 5th time, a dot is added in the front of the message to bypass the anti-spam system of EE.
+- If the same message is trying to be sent for the 4th time, a dot is added in the front of the message to bypass the anti-spam system of EE.
 
 ### Functions
 This is the list of methods the `Chatter` contains:
