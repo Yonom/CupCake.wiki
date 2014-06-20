@@ -19,7 +19,7 @@
 ### Step 2: Getting CupCake from NuGet package manager
 1. NuGet is automatically included in Visual Studio 2012 and higher. If you still need to download it, you can do so from [here](http://docs.nuget.org/docs/start-here/installing-nuget).
 2. Navigate to **Tools** -> **NuGet Package Manager** -> **Package Manager Console**
-3. Run the following command:  
+3. Run the following command in the console:  
 **`PM> Install-Package CupCake`**
 4. **IMPORTANT:** Restart Visual Studio for changes to take effect.
 
