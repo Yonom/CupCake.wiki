@@ -108,6 +108,8 @@ protected override string GetName()
 }
 ```
 
+***
+
 ### Changing the chat format (For all plugins)
 If you want to change the chat format of every CupCake message, you can replace the `IChatSyntaxProvider` of the `ChatService` with your own.
 Here is an empty template to use for this purpose:
