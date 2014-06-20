@@ -33,6 +33,7 @@ The **Add New Item** dialog box appears with the **C# Class** icon already selec
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Text;
 using CupCake;
 
 namespace $NamespaceName$
