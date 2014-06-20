@@ -17,11 +17,11 @@
 7. Click **OK**.
 
 ### Step 2: Getting CupCake from NuGet package manager
-0. NuGet is automatically included in Visual Studio 2012 and higher. If you still need to download it, you can do so from [here](http://docs.nuget.org/docs/start-here/installing-nuget).
-1. Navigate to **Tools** -> **NuGet Package Manager** -> **Package Manager Console**
-2. Run the following command:  
+1. NuGet is automatically included in Visual Studio 2012 and higher. If you still need to download it, you can do so from [here](http://docs.nuget.org/docs/start-here/installing-nuget).
+2. Navigate to **Tools** -> **NuGet Package Manager** -> **Package Manager Console**
+3. Run the following command:  
 **`PM> Install-Package CupCake`**
-3. **IMPORTANT:** Restart Visual Studio for changes to take effect.
+4. **IMPORTANT:** Restart Visual Studio for changes to take effect.
 
 ### Step 3: Adding a new CupCakeMuffin to the project
 1. In Solution Explorer, right-click the project name and click **Add**, and then click **Add Class**.
