@@ -34,7 +34,7 @@ This is the list of methods the `Chatter` contains:
 - `ChangeVisibility(bool visible)`: Changes the visibility of the room (`/visible <visible>`).
 
 ## Important things to consider
-- You must first receive an InitReceiveEvent, before being able to send any chat messages.
+- You first have to receive an InitReceiveEvent, before you are able to send any chat messages.
 - Most of the `Chatter` functions only work if the bot is the world owner.
 
 ## Examples
