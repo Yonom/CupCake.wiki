@@ -25,7 +25,7 @@ CupCake supports the following ranks by default:
 
 - **Host:** This rank is only given to the bot console.
 - **Admin:** Admins have access to absolutely everything except console-only commands. 
-- **Operator:** Operators have almost the same rights as admins, but are unable to do certain actions on admins (kicking, banning, etc.).
+- **Operator:** Operators have almost the same rights as admins, but are restricted from performing certain actions on admins (kicking, banning, etc.).
 - **Moderator:** This rank is temporary (reset once the user leaves the room), most level bot commands (other than setting wins for example) require this rank.
 - **Trusted:** These users can kick normal users and might be able to test alpha stage commands.
 - **User:** Default rank.
