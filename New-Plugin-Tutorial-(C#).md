@@ -35,6 +35,9 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using CupCake;
+using CupCake.Core.Events;
+using CupCake.Core.Log;
+using CupCake.Messages.Receive;
 
 namespace $NamespaceName$
 {
