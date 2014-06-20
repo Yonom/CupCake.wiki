@@ -5,7 +5,7 @@ While `EventsService` is usually not accessed directly by plugins, it is the cla
 Here are some examples of Events included in CupCake's API:
 - JoinPlayerEvent: Raised when a player is added to the player's list.
 - InitReceiveEvent: Raised when the bot has received the "init" message from EE.
-- UploadRequestEvent: Raised by plugins to tell the UploadService to place a certain block
+- ClearWorldEvent: Raised when the room is cleared.
 - ChangedPermissionEvent: Raised once a player's rank has been changed.
 
 ## About EventsManager
