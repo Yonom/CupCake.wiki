@@ -1,0 +1,87 @@
+All communication between the different parts of CupCake, and also with plugins, is done trough the central events system of CupCake.
+
+## About EventsService
+While `EventsService` is usually not accessed directly by plugins, it is the class that manages events and their handlers. An event is a class which inherits from the `Event` class. There can only be one event type per class.
+Here are some examples of Events included in CupCake's API:
+- JoinPlayerEvent: Raised when a player is added to the player's list.
+- InitReceiveEvent: Raised when the bot has received the "init" message from EE.
+- UploadRequestEvent: Raised by plugins to tell the UploadService to place a certain block
+- ChangedPermissionEvent: Raised once a player's rank has been changed.
+
+## About EventsManager
+The `EventsManager` class is a class which allows a `CupCakeMuffin` or `CupCakeService` to listen to events and also raise them. An `EventsManager` instance is created for every `CupCakeMuffin`/`CupCakeService` instance and can be accessed from `this.Events`. It holds a list of registered events for a specific plugin. Once a plugin is disabled, all command handlers are automatically removed and there is no need to do so manually.
+
+## Binding to an event
+The `EventsManager.Bind<T>(EventHandler<T> handler, EventPriority priority = EventPriority.Normal)` method can be used to listen to an event.  
+This is an example code that praises every player who gets the crown in your room:
+```csharp
+using CupCake;
+using CupCake.Players;
+
+namespace CrownAnnouncer
+{
+    public class CrownAnnouncer : CupCakeMuffin
+    {
+        protected override void Enable()
+        {
+            this.Events.Bind<CrownPlayerEvent>(this.OnCrown);
+        }
+
+        private void OnCrown(object sender, CrownPlayerEvent e)
+        {
+            this.Chatter.Reply(e.Player.Username, "Congrats, you have completed this level!");
+        }
+    }
+}
+```
+
+## Creating and raising your own events
+To create an event, simply inherit from the Event class located in `CupCake.Core.Events`.
+```csharp
+using CupCake.Core.Events;
+
+namespace EventsDemo
+{
+    public class SimpleEvent : Event
+    {
+        public int Number { get; set; }
+
+        public SimpleEvent(int number)
+        {
+            this.Number = number;
+        }
+    }
+}
+```
+
+Here is a simple plugin that demonstrates both listening to and raising our `SimpleEvent`:
+```csharp
+using CupCake;
+using CupCake.Core.Log;
+using CupCake.Messages.Receive;
+
+namespace EventsDemo
+{
+    public class EventsDemo : CupCakeMuffin
+    {
+        protected override void Enable()
+        {
+            this.Events.Bind<SimpleEvent>(this.OnSimpleEvent);
+            this.Events.Bind<InitReceiveEvent>(this.OnInit);
+        }
+
+        private void OnInit(object sender, InitReceiveEvent e)
+        {
+            // Raise a new SimpleEvent, with its number variable set to this room's woots
+            int number = e.TotalWoots;
+            this.Events.Raise(new SimpleEvent(number));
+        }
+
+        private void OnSimpleEvent(object sender, SimpleEvent e)
+        {
+            // Log the number of woots received.
+            this.Logger.Log(LogPriority.Debug, "Number of woots: " + e.Number);
+        }
+    }
+}
+```
