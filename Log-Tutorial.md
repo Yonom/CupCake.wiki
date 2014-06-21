@@ -32,4 +32,4 @@ namespace LogDemo
 ### Listening for other plugins' logs
 The `Logger.LogPlatform.LogReceived` event is raised every time a message is logged.
 ### Changing the log prefix for a plugin
-This works exactly the same way as chat prefixes do. Please visit the [Chatter Tutorial](https://github.com/Yonom/CupCake/wiki/Chat-Tutorial#changing-the-chat-prefix-for-a-plugin) for an explanation on how to archive this.
+This works exactly the same way as chat prefixes do. Please visit the [Chatter Tutorial](https://github.com/Yonom/CupCake/wiki/Chat-Tutorial#changing-the-chat-prefix-for-a-plugin) for an explanation on how to achieve this.
