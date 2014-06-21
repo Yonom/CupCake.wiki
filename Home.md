@@ -7,9 +7,11 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 
 ## Getting Started (Developers)
 1. [Creating a new Plugin](New-Plugin-Tutorial)
-2. [TODO:] Working with chat and logs
-3. [TODO:] Commands tutorial
+1. [Events Tutorial](Events-Tutorial)
+1. [Chat Tutorial](Chat-Tutorial)
+1. [Log Tutorial](Log-Tutorial)
 4. [TODO:] Working with blocks
 5. [TODO:] Working with players
 6. [TODO:] Working with ranks
+3. [TODO:] Commands tutorial
 7. [TODO:] Misc
