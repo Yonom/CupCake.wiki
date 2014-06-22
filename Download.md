@@ -1,1 +1,1 @@
-Please visit http://cupcake.yonom.org/download/setup.exe to download the latest version of CupCake.
+Please visit http://cupcake.yonom.org/ to download the latest version of CupCake.
