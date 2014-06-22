@@ -5,6 +5,7 @@
 - `LagCheckCount`: An integer representing the number of blocks that have been uploaded, but not yet confirmed.
 
 ## Methods
+- `ClearQueue()`: Clears the upload queue.
 - `UploadBlock(int x, int y, Block block)`: Uploads a block with the given data. (layer will default to `Layer.Foreground`)
 - `UploadBlock(Layer layer, int x, int y, Block block)`: Uploads a block with the given data.
 - `UploadCoinDoor(int x, int y, CoinDoorBlock block, int coinsToCollect)`: Uploads a coin door with the given data.
@@ -21,3 +22,37 @@
 - `GetWorldPortal(int x, int y, WorldPortalBlock block, string roomId)`: Gets an `UploadRequest` with the given data.
 - `GetSound(int x, int y, SoundBlock block, int soundId)`: Gets an `UploadRequest` with the given data.
 - `GetRotatable(int x, int y, RotatableBlock block, int rotation)`: Gets an `UploadRequest` with the given data.
+
+## Events
+- `UploadRequestEvent`: Raised whenever a block upload is requested. This event can be raised manually or using the `Upload__` methods of `UploadService`.
+- `FinishUploadEvent`: Raised whenever the upload queue empties.
+
+# Example
+In this example, the bot will fill a 20x20 rectangle with basic grey blocks.
+```csharp
+using CupCake;
+using CupCake.Messages.Blocks;
+using CupCake.Messages.Receive;
+
+namespace UploadDemo
+{
+    public class FillDemo : CupCakeMuffin
+    {
+        protected override void Enable()
+        {
+            this.Events.Bind<InitReceiveEvent>(this.OnInit);
+        }
+
+        private void OnInit(object sender, InitReceiveEvent e)
+        {
+            for (int x = 0; x < 20; x++)
+            {
+                for (int y = 0; y < 20; y++)
+                {
+                    this.UploadService.UploadBlock(x, y, Block.BasicGrey);
+                }
+            }
+        }
+    }
+}
+```
