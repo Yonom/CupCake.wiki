@@ -10,7 +10,6 @@ CupCake is a collection of libraries and tools that allow you to write bots for 
 - You must keep track of players, their locations, etc.
 - If a message in EE is updated, you have to search through all your code to find the right line to replace.
 - Your bot is not prune to block skipping (too fast upload)
-- If your bot has many commands, the code parsing them usually gets really complicated for anyone else to understand.  
 
 _Note: These are common problems that most EE bots suffer from. Some bots might have solved a few of these problems._
 
@@ -30,10 +29,15 @@ _Note: These are common problems that most EE bots suffer from. Some bots might 
 - CupCake parses the world data for you! It supports all blocks types (Coin doors, portals, etc.)
 - CupCake keeps track of all players (and their state) for you. 
 - The UploadService of CupCake takes care of uploading blocks with delay and makes sure no block is missed.
-- Commands have their own API in CupCake. Each command is implemented in a new class, making sure everything is organized!
 
 **Users:**
 - CupCake automatically updates itself. Older bots keep working with the latest version!
 - Your passwords are stored encrypted. Bots do not get direct access to them!
 - You choose which bots you want to activate when you join a room. You can have as many as you want enabled, all running on a single account.
 - Most bots contain a single .dll file and that is the actual bot logic.
+
+# Additional features
+- APIs for common tasks such as parsing commands
+- Database support for settings (including ranks) (SQLite, MySQL)
+- Split your bots functionality using plugin parts
+- Separated GUI and actual bot programs. Connect to a remote computer running CupCake and manage the bots it is running remotely!
