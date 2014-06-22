@@ -10,6 +10,7 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 1. [Events Tutorial](Events-Tutorial)
 1. [Chat Tutorial](Chat-Tutorial)
 1. [Log Tutorial](Log-Tutorial)
+1. [Room Tutorial](Room-Tutorial)
 1. [TODO:] Working with blocks
 1. [TODO:] Working with players
 1. [TODO:] Working with ranks
