@@ -13,16 +13,16 @@
 - `InitComplete`: A boolean representing whether the init message has been received.
 - `JoinComplete`: A boolean representing whether the join process has completed.
 
+## Methods
+- `Access(string roomKey)`: Tries to gain access by using the given room key.
+- `ChangeKey(string newKey)`: Changes the level's edit key. (Requires owner rights)
+- `Clear()`: Clears the level. (Requires owner rights)
+- `Save()`: Saves the level. (Requires owner rights)
+- `SetAllowPotions(bool allowed)`: Sets whether potions are allowed or not. (Requires owner rights)
+- `SetName(string newName)`: Changes the room name. (Requires owner rights)
+- `KillRoom()`: Kills the room. (Requires bot to be an EE moderator)
+
 ## Events
 - `AccessRoomEvent`: Raised whenever the `AccessRight` has been changed.
 - `MetaRoomEvent`: Raised whenever the room's metadata (name/plays/woots/etc.) are changed.
 - `JoinCompleteRoomEvent`: Raised when the bot has finished joining the room. (Init message received, all players added, crown set)
-
-## Methods
-- `Access(string roomKey)`: Tries to gain access by using the given room key.
-- `ChangeKey(string newKey)`: Changes the level's edit key.
-- `Clear()`: Clears the level.
-- `Save()`: Saves the level.
-- `SetAllowPotions(bool allowed)`: Sets whether potions are allowed or not.
-- `SetName(string newName)`: Changes the room name.
-- `KillRoom()`: Kills the room. (Requires bot to be an EE moderator)
