@@ -1,6 +1,6 @@
 `RoomService` stores metadata about the room you are currently inside. Please note that the contents of a room (blocks, etc) are stored in `WorldService`. To access data related to potions, use `PotionService`. Pressing keys can be done through `KeyService`
 
-### Properties
+## Properties
 - `WorldName`: A string representing the name of the world.
 - `Owner`: A string representing the username of the owner.
 - `Plays`: An integer representing the number of plays of the world.
@@ -13,12 +13,12 @@
 - `InitComplete`: A boolean representing whether the init message has been received.
 - `JoinComplete`: A boolean representing whether the join process has completed.
 
-### Events
+## Events
 - `AccessRoomEvent`: Raised whenever the `AccessRight` has been changed.
 - `MetaRoomEvent`: Raised whenever the room's metadata (name/plays/woots/etc.) are changed.
 - `JoinCompleteRoomEvent`: Raised when the bot has finished joining the room. (Init message received, all players added, crown set)
 
-### Methods
+## Methods
 - `Access(string roomKey)`: Tries to gain access by using the given room key.
 - `ChangeKey(string newKey)`: Changes the level's edit key.
 - `Clear()`: Clears the level.
