@@ -3,8 +3,6 @@ CupCake is a collection of libraries and tools that allow you to write bots for 
 
 # CupCake VS traditional bot programming
 ## Traditional bots
-These are some characteristics of traditional bots:  
-
 Developers:
 - For each bot, you need to create a new GUI for logging in, adding moderators, etc...
 - You need to remember dozens of message types and their arguments.
