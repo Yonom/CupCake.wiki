@@ -8,7 +8,7 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - If a given chat message is longer than 80 characters, it will be split in smaller parts. 
 - If the same message is trying to be sent for the 4th time, a dot is added in the front of the message to bypass the anti-spam system of EE.
 
-### Functions
+### Methods
 This is the list of methods the `Chatter` contains:
 - `Send(string msg)`: Sends the specified chat message without formatting.
 - `Chat(string msg)`: Sends the specified chat message with the current chat style.
