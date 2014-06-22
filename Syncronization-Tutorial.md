@@ -1,4 +1,4 @@
-Not every part of CupCake is thread-safe (although some parts are), therefore it is recommended that you execute all interactions with the API on the main thread of CupCake. `SynchronizationPlatform` assists you in doing so.
+Not every part of CupCake is thread-safe (although some parts are). Therefore it is recommended that you execute all interactions with the API on the main thread of CupCake. `SynchronizationPlatform` assists you in doing so.
 
 ## Properties
 - `SynchronizingObject`: Returns an `ISynchronizeInvoke` object.
