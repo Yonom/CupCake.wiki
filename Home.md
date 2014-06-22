@@ -1,5 +1,8 @@
 Welcome to CupCake wiki, the best place to get started with CupCake!
 
+- [About CupCake](About)
+- [Collaborators](Collaborators)
+
 ## Getting Started (Users)
 1. [Downloading CupCake](Download)
 1. [Working with the UI](Client-Tutorial)
