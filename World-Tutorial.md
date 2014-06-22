@@ -3,7 +3,7 @@
 ## Properties
 - `RoomWidth`: Returns the width of the current room.
 - `RoomHeight`: Returns the height of the current room.
-- `this[Layer layer, int x, int y]`: Returns the `WorldBlock` object at the given point.
+- `[Layer layer, int x, int y]`: Returns the `WorldBlock` object at the given point.
 
 ## Events
 - `PlaceWorldEvent`: Raised whenever a block is placed.
