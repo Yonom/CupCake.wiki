@@ -1,6 +1,6 @@
 CupCake is a collection of libraries and tools that allow you to write bots for the game Everybody Edits with ease. It removes the many complicated and tiring steps required to make even the most simple bots! With CupCake, you can setup a bot in less than 5 minutes, and spend the rest of your time actually creating useful stuff.
 
-- [Collaborators](../Collaborators)
+- [Collaborators](Collaborators)
 
 # CupCake vs. traditional bots
 ### Traditional bots
