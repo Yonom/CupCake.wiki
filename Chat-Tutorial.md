@@ -1,17 +1,17 @@
 CupCake provides you with an API to send chat messages. These chat messages will be formatted automatically to make all chat messages by the bot consistent.
 
-## About Chatter
+# About Chatter
 `Chatter` provides you with methods that allow you to send EE chat messages and also run EE commands. 
 
-### Features
+## Features
 - `Chatter` automatically adds a delay between chats to prevent the bot from sending too many chat messages. 
 - If a given chat message is longer than 80 characters, it will be split in smaller parts. 
 - If the same message is trying to be sent for the 4th time, a dot is added in the front of the message to bypass the anti-spam system of EE.
 
-### Properties
+## Properties
 - `ChatService`: Returns the underlying ChatService.
 
-### Methods
+## Methods
 - `Send(string msg)`: Sends the specified chat message without formatting.
 - `Chat(string msg)`: Sends the specified chat message with the current chat style.
 - `Reply(string username, string msg)`: Sends the specified message to the specified user.
@@ -35,12 +35,12 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - `PotionsOff(params Potion[] potions)`: Disables the given potions (`/potionsoff <potion1> <potion2> ...`).
 - `ChangeVisibility(bool visible)`: Changes the visibility of the room (`/visible <visible>`).
 
-## Important things to consider
+# Important things to consider
 - You first have to receive an InitReceiveEvent, before you are able to send any chat messages.
 - Most of the `Chatter` functions only work if the bot is the world owner.
 
-## Examples
-### Hello World
+# Examples
+## Hello World
 ```csharp
 using CupCake;
 using CupCake.Messages.Receive;
@@ -63,7 +63,7 @@ namespace ChatDemo
 ```
 Output: `<ChatDemo> Hello World!`
 
-### Welcome everyone!
+## Welcome everyone!
 ```csharp
 using CupCake;
 using CupCake.Players;
@@ -86,10 +86,10 @@ namespace ChatDemo
 ```
 Output: `<ChatDemo (@Processor)> Welcome to this world!`
 
-## Advanced Usage
-### Changing the chat prefix for a plugin
+# Advanced Usage
+## Changing the chat prefix for a plugin
 The chat prefixes (along with log prefixes) normally default to your class's namespace. If you want to alter this behavior, there are two options:
-#### Change the chat prefix for an assembly (Recommended)
+### Change the chat prefix for an assembly (Recommended)
 This changes the prefixes for all `CupCakeMuffin`/`CupCakeService` classes in the project.
 
 1. In solution explorer, navigate to `AssemblyInfo.cs` located under `Properties`.
@@ -98,7 +98,7 @@ This changes the prefixes for all `CupCakeMuffin`/`CupCakeService` classes in th
 [assembly: PluginName("CupCake")]
 ```
 
-#### Change the chat prefix for a single class
+### Change the chat prefix for a single class
 This method is **NOT recommended** and should only be used if the above method can not be used in your case.
 
 1. Add the following code to the `CupCakeMuffin`/`CupCakeService` where you want to change the prefix.
@@ -112,7 +112,7 @@ protected override string GetName()
 
 ***
 
-### Changing the chat format (For all plugins)
+## Changing the chat format (For all plugins)
 If you want to change the chat format of every CupCake message, you can replace the `IChatSyntaxProvider` of the `ChatService` with your own.
 Here is an empty template to use for this purpose:
 
