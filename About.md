@@ -23,13 +23,13 @@ Users:
 ## CupCake
 Developers:
 - An elegant UI does the tasks of logging in, saving the settings and joining the room.
-  - When you have an idea for a bot, you just want to jump in and start programming the actual bot right away. CupCake allows you to do exactly this.
-- CupCake has its own built in ranks system which is much more advanced than a basic mod list a typical bot has
+  - When you have an idea for a bot, you just want to jump in and start programming the actual bot right away.
+- Built in ranks system (Admin, Moderator, Banned, ...)
 - CupCake contains a huge API containing every single feature EE has. From pressing keys to uploading blocks.
   - Even if EE gets updated, we do our best to make sure old bots work with the newer API
 - CupCake parses the world data for you! It supports all blocks types (Coin doors, portals, etc.)
 - CupCake keeps track of all players (and their state) for you. 
-- The UploadService of CupCake takes care of uploading blocks slowly and makes sure no block is missed.
+- The UploadService of CupCake takes care of uploading blocks with delay and makes sure no block is missed.
 - Commands have their own API in CupCake. Each command is implemented in a new class, making sure everything is organized!
 
 Users:
