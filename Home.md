@@ -4,7 +4,7 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 - [Collaborators](Collaborators)
 
 ## Getting Started (Users)
-1. [Downloading CupCake](Download)
+1. [Download CupCake](http://cupcake.yonom.org/)
 1. [Working with the UI](Client-Tutorial)
 1. [Using Commands](Commands)
 
