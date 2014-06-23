@@ -26,7 +26,7 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - `RespawnAll`: Respawns all the users in the world (`/respawnall`).
 - `Kill(string username)`: Kills the specified user (`/kill <username>`).
 - `KillAll`: Kills all the users in the world (`/killemall`).
-- `Teleport(string username)`: Teleports the specified user to the client's location (`/teleport <username>`).
+- `Teleport(string username)`: Teleports the specified user to the client's (bot's) location (`/teleport <username>`).
 - `Teleport(string username, int x, int y)`: Teleports the specified user to the given coordinates (`/teleport <username> <x> <y>`).
 - `Mute(string username)`: Mutes the specified user (`/mute <username>`).
 - `Unmute(string username)`: Unmutes the specified user (`/unmute <username>`).
