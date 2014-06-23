@@ -37,6 +37,6 @@ _Note: These are common problems that most EE bots suffer from. Some bots might 
 
 # Additional features
 - APIs for common tasks such as parsing commands
-- Database support for settings (including ranks) (SQLite, MySQL)
-- Split your bots functionality using plugin parts
-- Separated GUI and actual bot programs. Connect to a remote computer running CupCake and manage the bots it is running remotely!
+- Database support for settings, such as ranks (SQLite, MySQL)
+- Split your bot's functionality using plugin parts
+- Separated GUI from actual bot code. Connect to a remote computer running CupCake and manage the bots it is running remotely!
