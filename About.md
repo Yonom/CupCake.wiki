@@ -8,7 +8,7 @@ CupCake is a collection of libraries and tools that allow you to write bots for 
 - You must parse the world data, and keep it updated
 - You must keep track of players, their locations, etc.
 - If a message in EE is updated, you have to search through all your code to find the right line to replace.
-- Your bot is not prune to block skipping (too fast upload)
+- Your bot is prone to block skipping (by uploading too quickly)
 
 _Note: These are common problems that most EE bots suffer from. Some bots might have solved a few of these problems._
 
