@@ -30,7 +30,7 @@ _Note: These are common problems that most EE bots suffer from. Some bots might 
 - The UploadService of CupCake takes care of uploading blocks with delay and makes sure no block is missed.
 
 **Users:**
-- CupCake automatically updates itself. Older bots keep working with the latest version!
+- CupCake automatically updates itself. Older bots continue to work with the latest version!
 - Your passwords are stored encrypted. Bots do not get direct access to them!
 - You choose which bots you want to activate when you join a room. You can have as many as you want enabled, all running on a single account.
 - Most bots contain a single .dll file and that is the actual bot logic.
