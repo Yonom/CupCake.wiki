@@ -31,4 +31,5 @@ You should read these documents after trying out the basic functions of CupCake.
 1. [Synchronization Tutorial](Synchronization-Tutorial)
 1. [Storage Tutorial](Storage-Tutorial)
 1. [Metadata Tutorial](Metadata-Tutorial)
-1. [Parts Tutorial](Parts-Tutorial)
+1. [Command Line Arguments](Command-Line-Arguments)
+1. [Creating a custom host application for CupCake](Creating-a-custom-host-application-for-CupCake)
