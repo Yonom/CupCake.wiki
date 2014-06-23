@@ -18,7 +18,7 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - `Kick(string username)`: Kicks the specified user (`/kick <username>`).
 - `Kick(string username, string reason)`: Kicks the specified user with the given message (`/kick <username> <reason>`).
 - `KickGuests`: Silently kicks all guests (`/kickguests`).
-- `LoadLevel`: Loads the level to the latest saved version (`/loadlevel`).
+- `LoadLevel`: Loads the level to the most recent saved version (`/loadlevel`).
 - `Reset`: Resets all the users' positions (`/reset`).
 - `GiveEdit(string username)`: Gives the specified user edit rights in the world (`/giveedit <username>`).
 - `RemoveEdit(string username)`: Removes the edit rights of the specified user in the world (`/removeedit <username>`).
