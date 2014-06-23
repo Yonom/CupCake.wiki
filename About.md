@@ -10,13 +10,13 @@ CupCake is a collection of libraries and tools that allow you to write bots for 
 - If a message in EE is updated, you have to search through all your code to find the right line to replace.
 - Your bot is prone to block skipping (by uploading too quickly)
 
-_Note: These are common problems that most EE bots suffer from. Some bots might have solved a few of these problems._
-
 **Users:**
 - Bots that you have downloaded break from time to time as EE gets updated.
 - Most bots store your passwords in plain text. Even if you trust a bot, other programs can steal your data.
 - You can not combine the functionality of two bots. Each bot you use must join the room using its own account.
 - Each bot consists of 2-3 files, making it hard for you to manage your bots easily.
+
+_Note: These are common problems that most EE bots suffer from. Some bots might have solved a few of these problems._
 
 ### CupCake
 **Developers:**
