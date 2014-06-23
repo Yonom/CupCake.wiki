@@ -13,12 +13,22 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 1. [Events Tutorial](Events-Tutorial)
 1. [Chat Tutorial](Chat-Tutorial)
 1. [Log Tutorial](Log-Tutorial)
-1. [World Tutorial](World-Tutorial)
+1. [Player Tutorial](Player-Tutorial)
+1. [Permissions Tutorial](Permissions-Tutorial)
 1. [Upload Tutorial](Upload-Tutorial)
-1. [Room Tutorial](Room-Tutorial)
+1. [World Tutorial](World-Tutorial)
+1. [Parts Tutorial](Parts-Tutorial)
+1. [Commands Tutorial](Commands-Tutorial)
 1. [Actions Tutorial](Actions-Tutorial)
-1. [TODO:] Working with blocks
-1. [TODO:] Working with players
-1. [TODO:] Working with ranks
-1. [TODO:] Commands tutorial
-1. [TODO:] Misc
+1. [Room Tutorial](Room-Tutorial)
+1. [Keys Tutorial](Keys-Tutorial)
+1. [Potions Tutorial](Potions-Tutorial)
+
+### Advanced
+You should read these documents after trying out the basic functions of CupCake.
+
+1. [Timers Tutorial](Timers-Tutorial)
+1. [Synchronization Tutorial](Synchronization-Tutorial)
+1. [Storage Tutorial](Storage-Tutorial)
+1. [Metadata Tutorial](Metadata-Tutorial)
+1. [Parts Tutorial](Parts-Tutorial)
