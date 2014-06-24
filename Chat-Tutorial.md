@@ -5,8 +5,8 @@ CupCake provides you with an API to send chat messages. These chat messages will
 
 ## Features
 - `Chatter` automatically adds a delay between chats to prevent the bot from sending too many chat messages. 
-- If a given chat message is longer than 80 characters, it will be split in smaller parts. 
-- If the same message is trying to be sent for the 4th time, a dot is added in the front of the message to bypass the anti-spam system of EE.
+- If a given chat message is longer than 80 characters, it will be split in smaller parts as individual chat messages.
+- If the same message is trying to be sent for the 4th time, a period is prefixed the message to bypass the anti-spam system of EE.
 
 ## Properties
 - `ChatService`: Returns the underlying ChatService.
@@ -15,8 +15,7 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - `Send(string msg)`: Sends the specified chat message without formatting.
 - `Chat(string msg)`: Sends the specified chat message with the current chat style.
 - `Reply(string username, string msg)`: Sends the specified message to the given user.
-- `Kick(string username)`: Kicks the specified user (`/kick <username>`).
-- `Kick(string username, string reason)`: Kicks the specified user with the given message (`/kick <username> <reason>`).
+- `Kick(string username, string reason)`: Kicks the specified user with the given message (`/kick <username> <reason>`). The `<reason>` parameter is optional.
 - `KickGuests`: Silently kicks all guests (`/kickguests`).
 - `LoadLevel`: Loads the level to the most recent saved version (`/loadlevel`).
 - `Reset`: Resets all the users' positions (`/reset`).
@@ -26,8 +25,7 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - `RespawnAll`: Respawns all the users in the world (`/respawnall`).
 - `Kill(string username)`: Kills the specified user (`/kill <username>`).
 - `KillAll`: Kills all the users in the world (`/killemall`).
-- `Teleport(string username)`: Teleports the specified user to the bot's location (`/teleport <username>`).
-- `Teleport(string username, int x, int y)`: Teleports the specified user to the given coordinates (`/teleport <username> <x> <y>`).
+- `Teleport(string username, int x, int y)`: Teleports the specified user to the given coordinates (`/teleport <username> <x> <y>`). If the `<x>` and `<y>` parameters are not used, it defaults to teleport the specified user to the bot's location
 - `Mute(string username)`: Mutes the specified user (`/mute <username>`).
 - `Unmute(string username)`: Unmutes the specified user (`/unmute <username>`).
 - `ReportAbuse(string username, string reason)`: Reports the specified user with the given reason (`/reportabuse <username> <reason>`).
