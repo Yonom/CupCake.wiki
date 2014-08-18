@@ -1,7 +1,7 @@
 **CupCake** is a collection of libraries and tools that facilitates bot development for the Flash game _Everybody Edits_. It removes the myriad, tedious steps required to make even the most simplest of bots! With CupCake, you can setup a bot in less than five minutes, and spend the rest of your time actually creating useful features.
 
-# CupCake vs. traditional bots
-### Traditional bots
+# CupCake vs. Traditional Bots
+### Traditional Bots
 **Developers:**
 - For each bot, you need to create a new GUI for logging in, adding moderators, etc...
 - You need to remember dozens of message types and their arguments.
@@ -35,7 +35,7 @@ _Note: These are common problems that most EE bots suffer from. Some bots might 
 - You choose which bots you want to activate when you join a room. You can have as many as you want enabled, all running on a single account.
 - Most bots contain a single .dll file and that is the actual bot logic.
 
-# Additional features
+# Additional Features
 - APIs for common tasks such as parsing commands
 - Database support for settings, such as ranks (SQLite, MySQL)
 - Split your bot's functionality using plugin parts
