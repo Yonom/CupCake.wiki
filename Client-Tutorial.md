@@ -1,7 +1,7 @@
 CupCake Client is the GUI application that allows you to run and manage CupCake bots running both on your machine and also remotely.
 
 ## Creating a new connection
-First, make sure you have got at least one CupCake account added. Pressing the **New Connection** button starts a new CupCake server (i.e. CupCake bot) and makes it request for data. Once the **New Connection** window appears, you can choose the right Profile, Account, enter a World ID and press the **Create** button. A new tab containing the connection Log will be opened informing you of the progress. By typing in the input box at the bottom of the window, you can execute commands.
+First, make sure you have at least one CupCake account added. Pressing the **New Connection** button starts a new CupCake server (i.e. CupCake bot) and makes it request for data. Once the **New Connection** window appears, you can chose the Profile and Account, and input the World ID, then press the **Create** button. A new tab containing the connection Log will be opened informing you of the progress. By typing in the input box at the bottom of the window, you can execute commands.
 Connections can be closed from **Connection -> Close Connection** or by simply closing the tab.
 
 ## Attaching to an external Server
