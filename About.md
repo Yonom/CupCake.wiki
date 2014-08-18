@@ -3,12 +3,12 @@
 # CupCake vs. Traditional Bots
 ### Traditional Bots
 **Developers:**
-- For each bot, you need to create a new GUI for logging in, adding moderators, etc...
+- For each bot, you need to create a new GUI for logging in, adding moderators, etc.
 - You need to remember dozens of message types and their arguments.
-- You must parse the world data, and keep it updated
+- You must parse the world data, and keep it updated.
 - You must keep track of players, their locations, etc.
 - If a message in EE is updated, you have to search through all your code to find the right line to replace.
-- Your bot is prone to block skipping (by uploading too quickly)
+- Your bot is prone to block skipping (by uploading too quickly).
 
 **Users:**
 - Bots that you have downloaded break from time to time as EE gets updated.
@@ -20,7 +20,7 @@ _Note: These are common problems that most EE bots suffer from. Some bots might 
 
 ### CupCake
 **Developers:**
-- An elegant UI does the tasks of logging in, saving the settings and joining the room.
+- An elegant user interface does the tasks of logging in, saving the settings and joining the room.
   - When you have an idea for a bot, you just want to jump in and start programming the actual bot right away.
 - Built in ranks system (Admin, Moderator, Banned, ...)
 - CupCake contains a huge API containing every single feature EE has. From pressing keys to uploading blocks.
@@ -30,7 +30,7 @@ _Note: These are common problems that most EE bots suffer from. Some bots might 
 - The UploadService of CupCake takes care of uploading blocks with delay and makes sure no block is missed.
 
 **Users:**
-- CupCake automatically updates itself. Older bots continue to work with the latest version!
+- CupCake automatically updates itself (utilizing ClickOnce). Older bots continue to work with the latest version!
 - Your stored passwords are encrypted - bots do not get direct access to them!
 - You choose which bots you want to activate when you join a room. You can have as many as you want enabled, all running on a single account.
 - Most bots contain a single .dll file and that is the actual bot logic.
