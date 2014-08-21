@@ -20,7 +20,7 @@ MyBotPart part2 = this.EnablePart<MyBotPart, MyBot>();
 If you want to avoid having to specify ```TProtocol``` every time you enable a part, change your main class so it inherits from ```CupCakeMuffin<TProtocol>```. 
 
 ```csharp
-public class MyBot : Muffin<MyBot>
+public class MyBot : CupCakeMuffin<MyBot>
 ```
 Now you can omit the second type parameter for ```EnablePart```.
 
