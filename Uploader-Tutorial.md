@@ -40,10 +40,10 @@ namespace UploadDemo
     {
         protected override void Enable()
         {
-            this.Events.Bind<InitReceiveEvent>(this.OnInit);
         }
 
-        private void OnInit(object sender, InitReceiveEvent e)
+        [EventListener]
+        private void OnInit(InitReceiveEvent e)
         {
             for (int x = 0; x < 20; x++)
             {
