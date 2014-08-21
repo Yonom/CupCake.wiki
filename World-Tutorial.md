@@ -46,18 +46,17 @@ namespace WorldDemo
     {
         protected override void Enable()
         {
-            this.Events.Bind<PlaceWorldEvent>(this.OnPlace);
         }
 
-        private void OnPlace(object sender, PlaceWorldEvent e)
+        [EventListener]
+        private void OnPlace(PlaceWorldEvent e)
         {
             string playerName = "World owner";
 
             if (e.Player != null)
                 playerName = e.Player.ChatName;
 
-            this.Logger.Log(LogPriority.Message,
-                String.Format("{0} has placed block with id {1}", playerName, e.WorldBlock.Block));
+            this.Logger.Log("{0} has placed block with id {1}", playerName, e.WorldBlock.Block);
         }
     }
 }
