@@ -49,10 +49,10 @@ namespace ChatDemo
     {
         protected override void Enable()
         {
-            this.Events.Bind<InitReceiveEvent>(this.OnInit);
         }
 
-        private void OnInit(object sender, InitReceiveEvent e)
+        [EventListener]
+        private void OnInit(InitReceiveEvent e)
         {
             this.Chatter.Chat("Hello World!");
         }
@@ -72,10 +72,10 @@ namespace ChatDemo
     {
         protected override void Enable()
         {
-            this.Events.Bind<JoinPlayerEvent>(this.OnJoin);
         }
 
-        private void OnJoin(object sender, JoinPlayerEvent e)
+        [EventListener]
+        private void OnJoin(JoinPlayerEvent e)
         {
             this.Chatter.Reply(e.Player.Username, "Welcome to this world!");
         }
