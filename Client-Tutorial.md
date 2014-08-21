@@ -1,17 +1,17 @@
 CupCake Client is the GUI application that allows you to run and manage CupCake bots running both on your machine and also remotely.
 
 ## Creating a new connection
-First, make sure you have at least one CupCake account added. Pressing the **New Connection** button starts a new CupCake server (i.e. CupCake bot) and makes it request for data. Once the **New Connection** window appears, you can chose the Profile and Account, and input the World ID, then press the **Create** button. A new tab containing the connection Log will be opened informing you of the progress. By typing in the input box at the bottom of the window, you can execute commands.
+First, make sure you have at least one CupCake account added. Press the **New Connection** button and wait for the **New Connection** window to appear. Chose the Profile (settings scheme), Account, and input the World ID, then press the **Create** button. A new tab containing the connection Log will be opened informing you of the progress. By typing in the input box at the bottom of the window, you can execute commands.
 Connections can be closed from **Connection -> Close Connection** or by simply closing the tab.
 
 ## Attaching to an external Server
 CupCake also allows you to control CupCake instances running on other machines using its Attach feature. By clicking on **Attach...** You will be prompted to enter the IP address of the server and its password. Once connected, you will be able to use all the functions like you would normally do. The only difference is that when closing the CupCake window this time, only your connection will be terminated, and the CupCake bot will still keep running on the target machine.
 
 ## Settings
-This section will explain the settings that can be changed in CupCake
+This section will explain the settings that can be changed in CupCake.
 
 ### Accounts
-To manage your Accounts, navigate to **Tools -> Manage Accounts...** A new window will open which will show you the saved Accounts. To create a new account, click on **New**. This will open up the **New Account** window which has a few fields that you can fill. The Name field is only for displaying purposes and must not match with the actual username of the player. 
+To manage your Accounts, navigate to **Tools -> Manage Accounts...** A new window will open which will show you the saved Accounts. To create a new account, click on **New**. This will open up the **New Account** window which has a few fields that you can fill. The Name field is only for displaying purposes and must not match with the actual username of the player. CupCake uses Rabbit and supports many different account types.   
 
 #### Regular accounts 
 For regular accounts (i.e. accounts created on EverybodyEdits.com) both Email and Password fields must be filled. CupCake encrypts passwords to make them harder for hackers to steal.
@@ -26,6 +26,9 @@ To generate a Facebook AccessToken:
 - You can't use this AccessToken every time. It will expire after 1 or 2 hour(s). 
 
 ***
+
+#### Other account types
+Take a look at the wiki page for Rabbit: [https://github.com/Decagon/Rabbit/wiki#explanation-of-parameters](https://github.com/Decagon/Rabbit/wiki#explanation-of-parameters) 
 
 ### Profiles
 Profiles specify the configuration to be used when joining a room. To manage your Profiles, navigate to **Tools -> Manage Profiles...** A new window will open which will show you the saved Profiles. When you first open CupCake, a new Profile named "\<Default\>" is created for you. To create a new profile, click on **New**. This will open up the **New Profile** window which has a few fields that you can fill. The Name field is only for displaying purposes.
