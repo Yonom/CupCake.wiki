@@ -10,6 +10,9 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 
 ## Getting Started (Developers)
 1. [Creating a new Plugin](New-Plugin-Tutorial)
+1. [Walkthrough: Speedrun bot](Walkthrough:-Speedrun-bot)
+
+## Documentation
 1. [Events Tutorial](Events-Tutorial)
 1. [Chat Tutorial](Chat-Tutorial)
 1. [Log Tutorial](Log-Tutorial)
@@ -24,10 +27,9 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 1. [Keys Tutorial](Keys-Tutorial)
 1. [Potions Tutorial](Potions-Tutorial)
 
-### Advanced
+### Advanced topics
 You should read these documents after trying out the basic functions of CupCake.
 
-1. [Timers Tutorial](Timers-Tutorial)
 1. [Synchronization Tutorial](Synchronization-Tutorial)
 1. [Storage Tutorial](Storage-Tutorial)
 1. [Metadata Tutorial](Metadata-Tutorial)
