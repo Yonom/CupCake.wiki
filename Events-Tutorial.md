@@ -20,9 +20,33 @@ The `EventsManager` class is a class which allows a `CupCakeMuffin` or `CupCakeS
 - ` TryGetBinding<T>(EventHandler<T> callback, out IBinding binding)`: Tries to get the IBinding object for the given event handler.
 - `Raise<T>(T eventArgs)`:
 
-# Binding to an event
-The `EventsManager.Bind<T>(EventHandler<T> handler, EventPriority priority = EventPriority.Normal)` method can be used to listen to an event.  
+#Binding to an event using attributes (Recommended method)
 This is an example code that praises every player who gets the crown in your room:
+```csharp
+using CupCake;
+using CupCake.Players;
+
+namespace CrownAnnouncer
+{
+    public class CrownAnnouncer : CupCakeMuffin
+    {
+        protected override void Enable()
+        {
+            this.Events.Bind<CrownPlayerEvent>(this.OnCrown);
+        }
+
+        [EventHandler]
+        private void OnCrown(object sender, CrownPlayerEvent e)
+        {
+            this.Chatter.Reply(e.Player.Username, "Congrats, you have completed this level!");
+        }
+    }
+}
+```
+# Binding to an event manually
+If it is not possible to know what event to listen on, you can use the `EventsManager` to bind to an event dynamically.  
+The `EventsManager.Bind<T>(EventHandler<T> handler, EventPriority priority = EventPriority.Normal)` is the method to use in these situations. 
+The same example above can be also written in this way as well:
 ```csharp
 using CupCake;
 using CupCake.Players;
@@ -75,18 +99,18 @@ namespace EventsDemo
     {
         protected override void Enable()
         {
-            this.Events.Bind<SimpleEvent>(this.OnSimpleEvent);
-            this.Events.Bind<InitReceiveEvent>(this.OnInit);
         }
 
-        private void OnInit(object sender, InitReceiveEvent e)
+        [EventListener]
+        private void OnInit(InitReceiveEvent e)
         {
             // Raise a new SimpleEvent, with its number variable set to this room's woots
             int number = e.TotalWoots;
             this.Events.Raise(new SimpleEvent(number));
         }
 
-        private void OnSimpleEvent(object sender, SimpleEvent e)
+        [EventListener]
+        private void OnSimpleEvent(SimpleEvent e)
         {
             // Log the number of woots received.
             this.Logger.Log(LogPriority.Debug, "Number of woots: " + e.Number);
