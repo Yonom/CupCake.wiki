@@ -83,7 +83,7 @@ We might want to add a small feature to automatically call `!stop` when players 
 [EventListener]
 private void OnCrown(CrownPlayerEvent e)
 {
-    CommandService.InvokeFromPlayer(e.Player, new ParsedCommand("!stop"));
+    CommandService.InvokeFromPlayer(e.Player, new ParsedCommand("stop"));
 }
 ```
 CupCake detects this method and calls the method once a player collects a crown. CupCake contains more than 100 events for every possible thing that could happen in EE!  
@@ -129,7 +129,7 @@ namespace Speedrun
         [EventListener]
         private void OnCrown(CrownPlayerEvent e)
         {
-            CommandService.InvokeFromPlayer(e.Player, new ParsedCommand("!stop"));
+            CommandService.InvokeFromPlayer(e.Player, new ParsedCommand("stop"));
         }
     }
 }
