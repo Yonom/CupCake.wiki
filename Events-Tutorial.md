@@ -129,9 +129,11 @@ The following priorities exist:
 - Lower
 
 The event handlers for every command will be run in in the following order: Highest, High, Normal, Low, Lowest.  
-Most CupCake components add their listener with the priority of "High". To change a value in an event, you should listen to it with a priority of Highest.
+Most CupCake components add their listener with the priority of "High". To change a variable in an event, you should listen to it with a priority of Highest.
 
 The following code demonstrates this:
 ```csharp
+[EventListener(EventPriority.Highest)]
+// or
 this.Events.Bind<InitReceiveEvent>(this.OnInit, EventPriority.Highest);
 ```
