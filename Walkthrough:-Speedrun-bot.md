@@ -2,12 +2,13 @@ Welcome, CupCake coder!
 
 The goal of this tutorial is to show you how easy it is to write bots with CupCake. You will learn the basics of the API and will be able to start writing your own unique bot in just a few minutes!  
 
-#Goal and prerequisite
-Our goal is to create a bot that assists you in measuring your times in speedruns.  
-Make sure to follow the instructions in the [New Plugin Tutorial](https://github.com/Yonom/CupCake/wiki/New-Plugin-Tutorial) first.  
+#Prerequisite 
+Make sure to follow the instructions in the [New Plugin Tutorial](https://github.com/Yonom/CupCake/wiki/New-Plugin-Tutorial) first to create a new project.  
 
 #Coding the bot
-We start by creating a new class called `SpeedrunBot`.
+Our goal is to create a bot that assists you in measuring your times in speedruns. Let's start! 
+
+We begin by creating a new class called `SpeedrunBot`.
 ```csharp
 using System;
 using CupCake;
