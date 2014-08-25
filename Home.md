@@ -10,7 +10,7 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 
 ## Getting Started (Developers)
 1. [Creating a new Plugin](New-Plugin-Tutorial)
-1. [Walkthrough: Speedrun bot](Walkthrough:-Speedrun-bot)
+1. [Walkthrough: Speedrun bot](Walkthrough%3A-Speedrun-bot)
 
 ## Documentation
 1. [Events Tutorial](Events-Tutorial)
