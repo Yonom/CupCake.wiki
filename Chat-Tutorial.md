@@ -12,9 +12,9 @@ CupCake provides you with an API to send chat messages. These chat messages will
 - `ChatService`: Returns the underlying ChatService.
 
 ## Methods
-- `Send(string msg)`: Sends the specified chat message without formatting.
-- `Chat(string msg)`: Sends the specified chat message with the current chat style.
-- `Reply(string username, string msg)`: Sends the specified message to the given user.
+- `Send(string msg)`: Sends the specified chat message without any formatting.
+- `Chat(string msg)`: Sends the specified chat message with the current chat style. (Usually `<BotName> Message`)
+- `Reply(string username, string msg)`: Sends the specified message to the given user. (`<BotName (@Username)> Message`)
 - `Kick(string username, string reason)`: Kicks the specified user with the given message (`/kick <username> <reason>`). The `<reason>` parameter is optional.
 - `KickGuests`: Silently kicks all guests (`/kickguests`).
 - `LoadLevel`: Loads the level to the most recent saved version (`/loadlevel`).
