@@ -56,3 +56,20 @@ namespace UploadDemo
     }
 }
 ```
+
+# Advanced Usage
+## UploadRequestEvents
+Every time one of the Upload methods is called, a new `UploadRequestEvent` is created and raised. Using `UploadBlock` is the same as:
+```csharp
+UploadRequestEvent request = Uploader.GetBlock(x, y, Block);
+this.Events.Raise(request);
+```
+
+`UploadRequestEvent` has some interesting properties:
+- `IsUrgent`: Determines whether the message should be put in the front or back of the queue. Must be set before raising the Event.
+- `SendTries`: Gets the number of times this message was attempted to be sent.
+- `Verified`: Gets whether this message has been successfully sent.
+
+There are also two events:
+- `TryingSend`: Occurs when this request is attempted to be sent. Can be called multiple times on the same block if the send fails.
+- `VerifyComplete`: Occurs when verification on this request completes.
