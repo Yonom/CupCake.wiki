@@ -29,6 +29,8 @@ A WorldBlock object represents a block in the world.
 
 ## Methods
 - `IsSame(IBlockPlaceSendEvent other)`: Returns whether the `IBlockPlaceSendEvent` has the same values as this block.
+- `ToEvent()`: Creates an `IBlockPlaceSendEvent` object with this block's data.
+- `Clone()`: Creates a copy of this WorldBlock.
 
 #Example
 In the following example, a message will be displayed in the log every time a player places a block.
