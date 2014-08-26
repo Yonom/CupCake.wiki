@@ -32,7 +32,6 @@ namespace CrownAnnouncer
     {
         protected override void Enable()
         {
-            this.Events.Bind<CrownPlayerEvent>(this.OnCrown);
         }
 
         [EventHandler]
