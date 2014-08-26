@@ -26,7 +26,6 @@ A WorldBlock object represents a block in the world.
 - `PortalRotation`: Returns the PortalRotation. (Only on portal blocks)
 - `SoundId`: Returns the SoundId. (Only on sound blocks)
 - `Rotation`: Returns the Rotation. (Only on rotatable blocks)
-- `Metadata`: Returns the MetadataStore object. View [Metadata Tutorial](Metadata-Tutorial) for more information.
 
 ## Methods
 - `IsSame(IBlockPlaceSendEvent other)`: Returns whether the `IBlockPlaceSendEvent` has the same values as this block.
@@ -61,3 +60,6 @@ namespace WorldDemo
     }
 }
 ```
+
+# Metadata support
+All `WorldBlock` objects support storing metadata. Take a look at the [Metadata Tutorial](Metadata-Tutorial) for more information.
