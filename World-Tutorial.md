@@ -1,4 +1,4 @@
-`WorldService` stores all the blocks inside a room.
+`WorldService` stores all the blocks inside a room. To place blocks, use `UploadService` instead.
 
 ## Properties
 - `RoomWidth`: Returns the width of the current room.
