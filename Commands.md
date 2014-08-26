@@ -325,6 +325,12 @@ Sets the visibility of the room.
 
 ### Misc
 
+#### `!shutdown` / `!end` (Admin)
+Terminates the bot.
+
+#### `!restart` (Admin)
+Restarts the bot.
+
 #### `!access [key]` (Moderator)
 Tries to gain edit access using the given key.
 
