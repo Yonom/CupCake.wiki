@@ -13,6 +13,7 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 1. [Walkthrough: Speedrun bot](Walkthrough%3A-Speedrun-bot)
 
 ## Documentation
+1. [General Guidelines](General-Guidelines)
 1. [Events Tutorial](Events-Tutorial)
 1. [Chat Tutorial](Chat-Tutorial)
 1. [Log Tutorial](Log-Tutorial)
