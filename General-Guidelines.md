@@ -10,7 +10,7 @@ These are the guidelines we recommend you to follow when writing bots for CupCak
 - Mark `CupCakeMuffin`/`CupCakeMuffinPart`/`CupCakeService`/`CupCakeServicePart` classes as sealed.
 
 ### Working with the API
-- Do not use `ConnectionPlatform`!
+- Do not use `ConnectionPlatform.Connection`!
   - Send messages by raising `SendEvent`s
   - Receive messages by listening to `ReceiveEvent`s
 - Unless you really have to, do not raise `ReceiveEvent` events.
