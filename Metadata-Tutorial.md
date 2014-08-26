@@ -7,4 +7,4 @@ All `Player` and `WorldBlock` objects, contain two methods that allow you to arc
 There is also a `MetadataChanged` event that gets called whenever a metadata gets changed.
 
 #Example
-[Walkthrough: Speedrun bot](Walkthrough:-Speedrun-bot) shows how you can use the Metadata API to store data about players.
+[Walkthrough: Speedrun bot](Walkthrough:-Speedrun-bot) shows how you can use the Metadata API to store data in player objects.
