@@ -18,7 +18,7 @@ Welcome to CupCake wiki, the best place to get started with CupCake!
 1. [Log Tutorial](Log-Tutorial)
 1. [Player Tutorial](Player-Tutorial)
 1. [Permissions Tutorial](Permissions-Tutorial)
-1. [Upload Tutorial](Upload-Tutorial)
+1. [Uploader Tutorial](Uploader-Tutorial)
 1. [World Tutorial](World-Tutorial)
 1. [Parts Tutorial](Parts-Tutorial)
 1. [Commands Tutorial](Commands-Tutorial)
