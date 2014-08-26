@@ -9,7 +9,7 @@ CupCake.Server.exe can also be run from a computer that does not support a GUI. 
 - **port:** Sets the port CupCake.Server should listen on.
 - **pin:** Sets the pin code required to connect. If its empty, no code will be required.
 - **e/email:** Sets the email address.
-- **p/password:** Sets the password.
+- **p/pass/password:** Sets the password.
 - **w/world:** Sets the world ID.
 - **db/dbtype:** Sets the database type. None or MySQL or SQLite
 - **cs/connectionstring/connectionsstr/connstr:** Set the database connection string.
