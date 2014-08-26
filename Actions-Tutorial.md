@@ -1,4 +1,4 @@
-`ActionService` provides functions to change the state of the bot's player (such as smiley, position, etc.)
+`ActionService` provides functions to change the state of the bot's player (such as smiley, position, etc.) To work with potions, use `PotionService`. To press keys, use `KeyService`.
 
 ## Methods
 - `ChangeFace(Smiley newSmiley)`: Changes smiley to the given one.
