@@ -3,10 +3,10 @@ All communication between the different parts of CupCake, and also with plugins,
 # Events
 An event is a class that inherits from the `Event` class. There can only be one event type per class.  
 Here are some examples of Events included in CupCake's API:  
-- JoinPlayerEvent: Raised when a player is added to the player's list.
-- InitReceiveEvent: Raised when the bot has received the "init" message from EE.
-- ClearWorldEvent: Raised when the room is cleared.
-- ChangedPermissionEvent: Raised once a player's rank has been changed.
+- `JoinPlayerEvent`: Raised when a player is added to the player's list.
+- `InitReceiveEvent`: Raised when the bot has received the "init" message from EE.
+- `ClearWorldEvent`: Raised when the room is cleared.
+- `ChangedPermissionEvent`: Raised once a player's rank has been changed.
 
 # EventsManager
 The `EventsManager` class is a class which allows a `CupCakeMuffin` or `CupCakeService` to listen to events and also raise them. An `EventsManager` instance is created for every `CupCakeMuffin`/`CupCakeService` instance and can be accessed from `this.Events`. It holds a list of registered events for a specific plugin. Once a plugin is disabled, all command handlers are automatically removed and there is no need to do so manually.
