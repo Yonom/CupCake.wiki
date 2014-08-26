@@ -3,6 +3,7 @@ CupCake.Server.exe can also be run from a computer that does not support a GUI. 
 #Arguments
 - **settings:** The location of a settings file (in xml)
 - **debug:** Makes CupCake.Server load files from the debug folder.
+- **localonly:** Allow connections only from the current machine.
 - **standalone:** Do not connect to a client. Do not request login data. Do not close if the Client connection is closed.
 - **autoconnect:** Do not request login data and automatically connect. (This still requires a client to be running, is ignored if standalone is set)
 - **envpath:** Internal use only.
