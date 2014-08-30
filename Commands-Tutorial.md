@@ -66,23 +66,58 @@ It is possible to replace a command with another one if you **really** need to.
 `HighPriorityAttribute` allows your command to reliably run before any other command with the same name does.
 
 ```csharp
-[Command("test")]
-[MinArgs(1)]
-[CorrectUsage("message")]
-private void TestCommand(IInvokeSource source, ParsedCommand message)
+[Command("kick")]
+[CorrectUsage("")]
+[HighPriority]
+private void KickCommand(IInvokeSource source, ParsedCommand message)
 {
-   source.Reply("You said: {0}", message.Args[0]);
+   source.Reply("The kick command has been disabled. Muhahahahaha!");
 }
 
 [EventListener]
 private void OnInvoke(InvokeEvent e)
 {
-    
+    // This method is run whenever a command is called.
+
+    if (String.Equals(e.Message.Type, "kick", StringComparison.OrdinalIgnoreCase))
+    {
+        // Ignore the warning that there is already a command with the same name.
+        e.IgnoresDuplicateWarning = true;
+    }
 }
 ```
 
 # Exceptions
 To provide users with error messages, throw exceptions of type `CommandException`:
+
+```csharp
+[Command("test")]
+[CorrectUsage("")]
+private void TestCommand(IInvokeSource source, ParsedCommand message)
+{
+   if (source.Group > Group.User)
+   {
+       throw new CommandException("Moderators are not allowed to use this command!");
+   }
+   
+   // Do stuff here (this will only run if the user doesn't have any mod rights!)
+}
+```
+**Warning:** If the exception is not of type `CommandException`, the bot will crash! CupCake will only handle `CommandExceptions`!
+
+# IInvokeSource
+The `IInvokeSource` class represents a caller of a command. By using `IInvokeSource.Reply` you can reply to the caller of a command regardless of whether it was called from the console or in game or anywhere else!
+
+It also contains properties for getting the `Name`, `Group` and the `Sender`.
+
+There are multiple types of IInvokeSource. The following types are included in the CupCake API:
+- `PlayerInvokeSource`
+- `ConsoleInvokeSource`
+- `ExternalInvokeSource`
+
+## Getting the player that called a command
+Because an `IInvokeSource` does not always represent a player in EE, it contains no `Player` property.  
+To get the player that called a command, you must call the `IInvokeSource.ToPlayerInvokeSource` extension method to convert it into a `PlayerInvokeSource` first. 
 
 ```csharp
 [Command("test")]
@@ -98,17 +133,30 @@ private void TestCommand(IInvokeSource source, ParsedCommand message)
    // Do stuff here (this will only run if the user is not in god mode!)
 }
 ```
-**Warning:** If the exception is not of type `CommandException`, the bot will crash! CupCake will only handle `CommandExceptions`!
 
-# IInvokeSource
-The `IInvokeSource` class represents a caller of a command. By using `IInvokeSource.Reply` you can reply to the caller of a command regardless of whether it was called from the console or in game or anywhere else!
+Note that if the test command is run from the console, `source.ToPlayerInvokeSource()` will throw a `InvalidInvokeSourceCommandException` which will abort the command excecution as well.
 
-It also contains properties for getting the `Name`, `Group` and the `Sender`.
+# ParsedCommand
+A `ParsedCommand` is a string that is broken into arguments.
+
+## Accessing the original command
+Use `ParsedCommand.Source` to get the original string that was used to generate the command. This does not include the prefix. (i.e. "!")
+
+## Accessing the arguments
+- `ParsedCommand.Args` array contains every argument that a command has. 
+- The command label is stored in `ParsedCommand.Type`.  
+- `ParsedCommand.Count` will return the number of arguments this command has.
+
+*Example:* `new ParsedCommand("kick somebody Hacker.")` will result in `{ Type = "kick", Args = ["somebody", "Hacker."], Count = 2 }`.
+
+- The `ParsedCommand.GetInt` method can be used to get an integer at the specified position. This will throw a `CommandException` if it fails.  
+- The `ParsedCommand.GetTrail` will get a string made of all parameters after the specified index added together with spaces. Useful for getting values of parameters that can contain spaces.  
+*Example:* `string reason = new ParsedCommand("kick somebody Please, do not hack.").GetTrail(1);` will be equal to `"Please, do not hack."`,
 
 # Matching players
 CupCake includes built-in support for searching for specific players. This will allow your plugins to take advantage of features explained in [Commands Documentation (Players)](Commands#players).
 
-`PlayerService.MatchPlayer` methods can be used for this purpose.
+`PlayerService.MatchPlayer` method can be used for this purpose.
 
 ```csharp
 [Command("test")]
@@ -116,12 +164,28 @@ CupCake includes built-in support for searching for specific players. This will 
 [CorrectUsage("player")]
 private void TestCommand(IInvokeSource source, ParsedCommand message)
 {
-   var caller = source.ToPlayerInvokeSource().Player;
-   if (caller.IsGod)
-   {
-       throw new CommandException("Not allowed to run this command in god mode!");
-   }
-   
-   // Do stuff here (this will only run if the user is not in god mode!)
+   var player = this.PlayerService.MatchPlayer(message.Args[0]);
+   this.Chatter.Reply(player.Username, "Test!");
+}
+```
+## Offline support
+Some commands can work even if there is no player online. There is a second version of `MatchPlayer` that does not throw an exception if the player was not found. Here is an example:
+```csharp
+[Command("test")]
+[MinArgs(1)]
+[CorrectUsage("player")]
+private void TestCommand(IInvokeSource source, ParsedCommand message)
+{
+   this.PlayerService.MatchPlayer(message.Args[0],
+       player =>
+       {
+           // This code is run if the player is online
+           source.Reply("Found {0}!", player.Username);
+       },
+       username =>
+       {
+           // This code is run if the player isn't online
+           source.Reply("{0} is offline. :(", username);
+       });
 }
 ```
