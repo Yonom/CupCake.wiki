@@ -52,7 +52,7 @@ private void TestCommand(IInvokeSource source, ParsedCommand message)
    source.Reply("You said: {0}", message.Args[0]);
 }
 ```
-Now, if you run `!help test`, this will result in:
+Now, if you run `!help test`, it will result in:
 ```csharp
 PROCESSOR: <MyBot> Command usage: !test message
 ```
