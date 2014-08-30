@@ -26,6 +26,7 @@ private void TestCommand(IInvokeSource source, ParsedCommand message)
 }
 ```
 Now, only people ranked Moderator or higher will be able to run this command.  
+
 **Important:** Make sure to read the [Commands Documentation (Permissions)](Commands#permissions) for choosing the MinGroup value. Usually, you can set most commands' minimum group to `Group.Moderator` unless they are too dangerous and can cause permanent damage.
 
 ## Setting a minimum number of arguments
