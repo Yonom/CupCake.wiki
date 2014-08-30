@@ -3,7 +3,7 @@ CupCake bots do not include a UI, all interaction with the bots is done through 
 To learn how commands are used, refer to the [Commands Documentation](Commands).
 
 # Creating a command
-The `CommandAttribute` can be used to create a new command. The following code demonstrates how you can create a new command that gets invoked when anybody says "!test".
+The `CommandAttribute` can be used to create a new command. The following code demonstrates how you can create a new command that gets invoked when anybody says `!test`.
 
 ```csharp
 [Command("test")]
