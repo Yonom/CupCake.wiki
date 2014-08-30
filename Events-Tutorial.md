@@ -21,6 +21,7 @@ The `EventsManager` class is a class which allows a `CupCakeMuffin` or `CupCakeS
 - `Raise<T>(T eventArgs)`:
 
 #Binding to an event using attributes (Recommended method)
+Just by simply adding the `[EventListener]` line to a method in your `CupCakeMuffin`, you will bind to an event. The last parameter of the method must be the Event class you are listening for. You might also optionally include a `sender` parameter of type `object` as the first parameter.  
 This is an example code that praises every player who gets the crown in your room:
 ```csharp
 using CupCake;
