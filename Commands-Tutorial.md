@@ -1,4 +1,4 @@
-CupCake bots do not include a UI, all interaction with the bots is done through commands. `CommandService` contains methods for invoking commands. All other command API features are used through attributes.
+CupCake bots do not include a UI, all interaction with the bots is done through commands. `CommandService` contains methods for invoking commands. All other command API features are consumed through attributes.
 
 To learn how commands are used, refer to the [Commands Documentation](Commands).
 
