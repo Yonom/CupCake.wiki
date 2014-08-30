@@ -35,10 +35,17 @@ namespace CrownAnnouncer
         }
 
         [EventHandler]
-        private void OnCrown(object sender, CrownPlayerEvent e)
+        private void OnCrown(CrownPlayerEvent e)
         {
             this.Chatter.Reply(e.Player.Username, "Congrats, you have completed this level!");
         }
+
+        // Or
+        //[EventHandler]
+        //private void OnCrown(object sender, CrownPlayerEvent e)
+        //{
+        //    this.Chatter.Reply(e.Player.Username, "Congrats, you have completed this level!");
+        //}
     }
 }
 ```
