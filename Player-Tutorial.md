@@ -15,6 +15,14 @@ if (this.PlayerService.TryGetPlayer(userId, out player))
 }
 ```
 
+## Looping through players
+```csharp
+foreach (Player p in this.PlayerService.Players)
+{
+    this.Chatter.Chat("Hey {0}!", p.ChatName);
+}
+```
+
 ## Accessing the bot player
 The bot player can be accessed through `PlayerService.OwnPlayer`.
 
@@ -43,3 +51,10 @@ The player currently owning the crown is stored in the `PlayerService.CrownPlaye
 `Player.ChatName` gets the name that would appear when a player's name is tab completed (without the colon). Use this when mentioning players in your chat messages.
 
 # Events
+`CupCake.Players` includes many events. Most of these are duplicates to similar `ReceiveEvent`s but it is recommended to use these whenever possible. PlayerEvents include a `Player` property that contains the player object for the event.
+
+## JoinPlayerEvent vs AddPlayerEvent
+`JoinPlayerEvent` is raised whenever a player is added to the players list.  
+`AddPlayerEvent` is raised after receiving a `AddReceiveEvent`.  
+
+The difference between these two is that `JoinReceiveEvent` is also raised for the bots own player while `AddPlayerEvent` is only raised for other players. If you aren't sure, use `JoinPlayerEvent`.
