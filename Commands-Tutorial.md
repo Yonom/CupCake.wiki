@@ -88,6 +88,7 @@ private void OnInvoke(InvokeEvent e)
     }
 }
 ```
+**Warning:** Make sure you really, really, really need to do this. This can cause serious incompatibility issues.
 
 # Exceptions
 To provide users with error messages, throw exceptions of type `CommandException`:
