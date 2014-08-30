@@ -3,7 +3,7 @@ CupCake bots do not include a UI, all interaction with the bots is done through 
 To learn how commands are used, refer to the [Commands Documentation](Commands).
 
 # Creating a command
-The `CommandAttribute` can be used to create a new command. The following code demonstrates how you can create a new command that gets invoked when anybody says "!hi".
+The `CommandAttribute` can be used to create a new command. The following code demonstrates how you can create a new command that gets invoked when anybody says "!test".
 
 ```csharp
 [Command("test")]
@@ -41,7 +41,7 @@ private void TestCommand(IInvokeSource source, ParsedCommand message)
 ```
 
 ## Providing help
-The `CorrectUsageAttribute` lets you set a message to be displayed when a command is used in a wrong way or if  `!help` is used.
+The `CorrectUsageAttribute` lets you set a message to be displayed when a command is used in a wrong way or if  [`!help`](Commands#help-command-moderator) is used.
 
 ```csharp
 [Command("test")]
