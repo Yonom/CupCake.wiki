@@ -1,4 +1,4 @@
-CupCake bots do not include a UI, all interaction with the bots is done through commands. `CommandService` contains methods for invoking commands. All other command API features are used with attributes.
+CupCake bots do not include a UI, all interaction with the bots is done through commands. `CommandService` contains methods for invoking commands. All other command API features are used through attributes.
 
 To learn how commands are used, refer to the [Commands Documentation](Commands).
 
@@ -189,3 +189,47 @@ private void TestCommand(IInvokeSource source, ParsedCommand message)
        });
 }
 ```
+
+# CommandService
+CommandService is responsible for raising `InvokeEvent` events.
+## Properties
+- `CommandService.CommandPrefix`: Gets or sets what character every command in game must start with.
+- `CommandService.ResponseMinGroup`: The minimum Group you must have before the bot starts giving you feedback about commands that do not exist.
+
+## Invoking commands
+### As a plugin
+```csharp
+This simulates a command call from a plugin. 
+var source = new ExternalInvokeSource(this, Group.Host, "MyAwesomePlugin",
+    (pluginName, message) =>
+    {
+        this.Logger.Log("{0}: {1}", pluginName, message);
+    });
+this.CommandService.Invoke(source, new ParsedCommand("test"));
+```
+### As a player
+This simulates a command call from a player. 
+
+```csharp
+// Example 1
+this.CommandService.InvokeFromPlayer(player, new ParsedCommand("test"));
+
+// Example 2
+this.CommandService.InvokeFromPlayer(player, Group.Admin, new ParsedCommand("test"));
+```
+In the first example, the command might fail if the user does not have enough rights to call the test command.  
+In the second example however, we will override the player's rank and the call should always work.
+
+### As the console
+This simulates a command call from the console. 
+
+```csharp
+// Example 1
+this.CommandService.InvokeFromPlayer(new ParsedCommand("test"));
+
+// Example 2
+this.CommandService.InvokeFromPlayer(Group.User, new ParsedCommand("test"));
+```
+
+In the first example, the command will run with `Group.Host` rights.  
+In the second example, the command will run with `Group.User` rights.
