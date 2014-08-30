@@ -19,7 +19,7 @@ if (this.PlayerService.TryGetPlayer(userId, out player))
 ```csharp
 foreach (Player p in this.PlayerService.Players)
 {
-    this.Chatter.Chat("Hey {0}!", p.ChatName);
+    this.Logger.Log("{0} is in the world!", p.ChatName);
 }
 ```
 
