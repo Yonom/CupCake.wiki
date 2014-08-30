@@ -57,4 +57,4 @@ The player currently owning the crown is stored in the `PlayerService.CrownPlaye
 `JoinPlayerEvent` is raised whenever a player is added to the players list.  
 `AddPlayerEvent` is raised after receiving a `AddReceiveEvent`.  
 
-The difference between these two is that `JoinReceiveEvent` is also raised for the bots own player while `AddPlayerEvent` is only raised for other players. If you aren't sure, use `JoinPlayerEvent`.
+The difference between these two is that `JoinReceiveEvent` is also raised for the bot's own player while `AddPlayerEvent` is only raised for other players. If you aren't sure, use `JoinPlayerEvent`.
