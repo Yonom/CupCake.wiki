@@ -53,6 +53,15 @@ The player currently owning the crown is stored in the `PlayerService.CrownPlaye
 # Events
 `CupCake.Players` includes many events. Most of these are duplicates to similar `ReceiveEvent`s but it is recommended to use these whenever possible. PlayerEvents include a `Player` property that contains the player object for the event.
 
+In this example, every move by any player is logged.
+```csharp
+[EventListener]
+private void OnMove(MovePlayerEvent e)
+{
+    this.Logger.Log("{0} moved to X:{1} Y:{2}", e.Player.ChatName, e.Player.PosX, e.Player.PosY);
+}
+```
+
 ## JoinPlayerEvent vs AddPlayerEvent
 `JoinPlayerEvent` is raised whenever a player is added to the players list.  
 `AddPlayerEvent` is raised after receiving a `AddReceiveEvent`.  
