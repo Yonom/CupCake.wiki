@@ -57,6 +57,45 @@ namespace UploadDemo
 }
 ```
 
+# Example 2
+In this example, we will place special block types like coin doors and portals.
+```csharp
+using CupCake;
+using CupCake.Messages.Blocks;
+using CupCake.Messages.Receive;
+
+namespace UploadDemo
+{
+    public class FillDemo : CupCakeMuffin
+    {
+        protected override void Enable()
+        {
+        }
+
+        [EventListener]
+        private void OnInit(InitReceiveEvent e)
+        {
+            // Place a coin door requiring 10 coins to pass.
+            this.UploadService.UploadCoinDoor(1, 1, CoinDoorBlock.DoorCoinDoor, 10); 
+
+            // Place a portal with id = 0, target = 1, direction = right.
+            this.UploadService.UploadPortal(1, 2, PortalBlock.Portal, 0, 1, PortalRotation.Right);
+            
+            // Place a world portal to the world "PW01".
+            this.UploadService.UploadWorldPortal(1, 3, WorldPortalBlock.WorldPortal, "PW01");
+
+            // Place a sign saying "Hey".
+            this.UploadService.UploadLabel(1, 4, LabelBlock.DecorSign, "Hey");
+
+            // Place a piano sound block 
+            this.UploadService.UploadSound(1, 5, SoundBlock.MusicPiano, 1);
+
+            // Place a spike facing upwards
+            this.UploadService.UploadRotatable(1, 6, RotatableBlock.HazardSpike, (uint)SpikeRotation.Up);
+        }
+    }
+}
+```
 # Advanced Usage
 ## UploadRequestEvents
 Every time one of the Upload methods is called, a new `UploadRequestEvent` is created and raised. Using `UploadBlock` is the same as:
