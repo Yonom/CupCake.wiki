@@ -241,7 +241,7 @@ In the first example, the command will run with `Group.Host` rights.
 In the second example, the command will run with `Group.User` rights.
 
 # CommandManager
-The `CommandManager` class of every CupCakeMuffin is stored in the `Properties` property. It contains methods for enabling, disabling and editing commands.
+The `CommandManager` class of every CupCakeMuffin is stored in the `Commands` property. It contains methods for enabling, disabling and editing commands.
 
 ## Example: Removing Commands
 ```csharp
