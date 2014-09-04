@@ -90,8 +90,8 @@ private void OnInvoke(InvokeEvent e)
 ```
 **Warning:** Make sure you really, really, really need to do this. This can cause serious incompatibility issues.
 
-## Creating command handlers that are not automatically loaded
-`LabelAttribute` works just like `CommandAttribute` with the exception that it is not automatically registered. This command can later be registered through the `Commands` object. (More documentation is found below.) 
+## Manual Commands
+`LabelAttribute` works just like `CommandAttribute` with the exception that it does not automatically register the handler. This command can later be manually registered through the (`CommandManager`)[#commandmanager].
 
 # Exceptions
 To provide users with error messages, throw exceptions of type `CommandException`:
