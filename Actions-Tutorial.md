@@ -16,4 +16,4 @@
 - `GodMode(bool enabled)`: Toggles god mode. (Requires the bot to have edit rights)
 - `GuardianMode(bool enabled)`: Toggles guardian mode. (Requires the bot to be an EE guardian!)
 - `ModMode()`: Enters mod mode. (Requires the bot to be an EE moderator!)
-- `Purple(bool show)`: Toggles purple switch for bot.
+- `Purple(bool show)`: Toggles purple switch for the bot.
