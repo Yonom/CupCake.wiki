@@ -13,6 +13,6 @@
 - `Die()`: Makes the bot die.
 - `AutoSay(AutoText text)`: Chats the given autotext.
 - `WootUp()`: Gives the room a woot.
-- `GodMode(bool enabled)`: Toggles god mode. (Requires the bot to have edit rights)
-- `GuardianMode(bool enabled)`: Toggles guardian mode. (Requires the bot to be a guardian!)
-- `ModMode()`: Enters mod mode. (Requires the bot to be an EE moderator!)
+- `GodMode(bool enabled)`: Toggles god mode. (Requires bot to have edit rights)
+- `GuardianMode(bool enabled)`: Toggles guardian mode. (Requires bot to be a guardian!)
+- `ModMode()`: Enters mod mode. (Requires bot to be an EE moderator!)
